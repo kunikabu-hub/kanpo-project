@@ -24,6 +24,10 @@ Google Drive 共有フォルダの整理済み構成:
 └── 09_システム仕様
 ```
 
+## プロンプト
+
+- [絵本脚本AI自動採点プロンプト](prompts/script-evaluator.md) - CX通信→絵本脚本の構造品質を40点満点で機械的に採点（PASS/FAIL判定＋改善指示）
+
 ## ツール連携
 
 - [Manus AI連携ガイド](docs/manus-integration.md)
