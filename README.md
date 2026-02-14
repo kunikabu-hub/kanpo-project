@@ -28,6 +28,7 @@ Google Drive 共有フォルダの整理済み構成:
 
 - [絵本脚本AI自動採点プロンプト](prompts/script-evaluator.md) - CX通信→絵本脚本の構造品質を40点満点で機械的に採点（PASS/FAIL判定＋改善指示）
 - [三層評価統合プロンプト](prompts/three-layer-evaluator.md) - AI構造評価（25%）×アンケート効果（50%）×脚本専門家（25%）の統合QA判定
+- [Manus用スライド生成プロンプト](prompts/manus-slide-generator.md) - 評価結果をManusに貼ってPPTX自動生成
 
 ## サンプルデータ
 
